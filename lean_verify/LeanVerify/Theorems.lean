@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms qmoosa_spacemesh_proof_space_reentrancy_blocked
+#print axioms qmoosa_spacemesh_proof_space_underpaid_rejected
+#print axioms qmoosa_spacemesh_proof_space_zero_owner_rejected
+#print axioms qmoosa_spacemesh_proof_space_mint_preserves_cap
+#print axioms qmoosa_spacemesh_proof_space_mint_conserves_supply_diff
+end LeanVerify
